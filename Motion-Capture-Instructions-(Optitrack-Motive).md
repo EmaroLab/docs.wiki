@@ -1,0 +1,91 @@
+How-To for the Motion Capture System @ EMAROlab
+================================================
+(abbr.:MoCap = motion capture)
+
+A. MoCap Start and Calibration
+----------------------------------
+**1.** Connect the cameras hub power plug to the socket (verify that the cameras LED and screen are turning on)
+
+**2.** On the dedicated desktop PC open the "Motive" program.
+
+**3.** Click on "Perform Camera Calibration"
+   (PS: if the condition between two successive test have not changed you may skip this steps amd jump to point 10)
+
+**4.** With the Calibrating Wand (3-markers in line) move in the MoCap area, trying to cover all the area you want to use.
+
+**5.** Once you're done, click on "Calculate". The result of the calibration also returns the system's accuracy.
+
+**6.** Click on "Apply" to accept the calibration and save it on the PC.
+
+**7.** Position the L-shaped calibrating tool (3-markers on a metal L) in the point you want to use as the origin of the World Reference Frame.
+
+**8.** Click on "Set ground plane" and remove the calibrating L.
+
+**9.** Click on "Help->Show Quick Start"
+
+**10.** Click on "Open Camera Calibration", and select the calibration file saved at point 6
+
+
+B. Offline Recording
+--------------------
+**1.** Start positioning your markers in the MoCap area.
+
+**2.** Click on the typical red recording button to start an acquisition
+
+**3.** ...RECORDING...
+
+**4.** Click again on the button to stop recording
+
+**5.** In the file tree are listed all the generated files, one for each marker
+
+**6.** Right-click on the file you want to save and select -> "Export tracking data"
+
+**7.** Select the "CSV" format (comma separated value) and save.
+
+**Remark 1**: It is possible to rename the markers and this is advised when you use more than one contemporarily. (Help section to be refined here)
+
+**Remark 2**: Sometimes the system loses track of a marker, and when it tracks it again it is treated as a new marker. It is possible to merge the two acquisitions to reconstruct the whole history (Help section to be refined here)
+
+**Remark 3**: You can group together sets of markers by creating Rigid bodies, check point C.
+
+
+C. Rigid-body creation in Motive:
+---------------------------------
+
+**1.** In Motive, under "View" select "Rigid Body Properties"
+
+**2.** Select at least 3 markers and in the "Rigid Bodies" tab click on "Create From Selection"
+
+**3.** Now the program creates a visual rigid body and associates a marker to the calculated center of mass.
+   The ID of the bodies (you will need it in point E) is given incrementally, so keep track of the bodies
+   you are adding. The ID is the number contained in the "Name" under "General Properties".
+   
+   
+D. Online rigid body pose publishing in Motive:
+
+**1.** To set up the publishing you can also check http://wiki.ros.org/mocap_optitrack . Here is a brief summary updated to the latest Motive version, but on the website you find some useful pictures as a reference (beware that on the website the "Rigid body" is called Trackable").
+
+**2.** Open the "Streaming Properties" pane in Tracking Tools and enable the "Broadcast Frame Data" checkbox. Set the "Stream Rigid Bodies" option to "True" if it's not set already.
+
+**3.** Set "Type" to "Multicast", the ports should be left as-is.
+
+**4) Unless the machine running Tracking Tools has multiple network interfaces, the "Local Interface" may be set as "Preferred". The "Multicast Interface" should be set to the address of the machine running the mocap_optitrack node (that we will set up in point E). 
+
+
+E. Reading the published pose using a ROS node
+----------------------------------------------
+**1.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin_workspace (in the "src" folder)
+
+**2.** Type: 
+```
+$ roscd mocap_optitrack/config
+$ vi mocap.yaml
+```
+   By editing this file you can change the topic name and the rigid bodies you want to publish.
+
+**3.** Compile using catkin_make
+
+**4.** Use the launch file to launch the node:
+```
+$ roslaunch mocap_optitrack mocap.launch
+```

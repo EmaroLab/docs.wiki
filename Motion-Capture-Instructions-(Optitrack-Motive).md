@@ -62,7 +62,7 @@ C. Rigid-body creation in Motive:
    
    
 D. Online rigid body pose publishing in Motive:
-
+-----------------------------------------------
 **1.** To set up the publishing you can also check http://wiki.ros.org/mocap_optitrack . Here is a brief summary updated to the latest Motive version, but on the website you find some useful pictures as a reference (beware that on the website the "Rigid body" is called Trackable").
 
 **2.** Open the "Streaming Properties" pane in Tracking Tools and enable the "Broadcast Frame Data" checkbox. Set the "Stream Rigid Bodies" option to "True" if it's not set already.

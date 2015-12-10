@@ -63,29 +63,29 @@ C. Rigid-body creation in Motive:
    
 D. Online rigid body pose publishing in Motive:
 -----------------------------------------------
-**1.** To set up the publishing you can also check http://wiki.ros.org/mocap_optitrack . Here is a brief summary updated to the latest Motive version, but on the website you find some useful pictures as a reference (beware that on the website the "Rigid body" is called Trackable").
+**1.** To set up the publishing you can also check <http://wiki.ros.org/mocap_optitrack>. Here is a brief summary updated to the latest Motive version, but on the website you find some useful pictures as a reference (beware that on the website the "Rigid body" is called Trackable").
 
 **2.** Open the "Streaming Properties" pane in Tracking Tools and enable the "Broadcast Frame Data" checkbox. Set the "Stream Rigid Bodies" option to "True" if it's not set already.
 
 **3.** Set "Type" to "Multicast", the ports should be left as-is.
 
-**4) Unless the machine running Tracking Tools has multiple network interfaces, the "Local Interface" may be set as "Preferred". The "Multicast Interface" should be set to the address of the machine running the mocap_optitrack node (that we will set up in point E). 
+**4.** Unless the machine running Tracking Tools has multiple network interfaces, the "Local Interface" may be set as "Preferred". The "Multicast Interface" should be set to the address of the machine running the mocap_optitrack node (that we will set up in point E). 
 
 
 E. Reading the published pose using a ROS node
 ----------------------------------------------
-**1.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin_workspace (in the "src" folder)
+**0.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin_workspace (in the "src" folder)
 
-**2.** Type: 
+**0.** Type: 
 ```
 $ roscd mocap_optitrack/config
 $ vi mocap.yaml
 ```
    By editing this file you can change the topic name and the rigid bodies you want to publish.
 
-**3.** Compile using catkin_make
+**0.** Compile using catkin_make
 
-**4.** Use the launch file to launch the node:
+**0.** Use the launch file to launch the node:
 ```
 $ roslaunch mocap_optitrack mocap.launch
 ```

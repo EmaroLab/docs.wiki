@@ -1,12 +1,14 @@
 How-To for the MoCap System @ EMAROlab
 ================================================
-(abbr.:MoCap = motion capture)
+*(abbr.:MoCap = motion capture)*
 
-* [[Start And Calibration|Motion-Capture-Instructions-(Optitrack-Motive)#a-start-and-calibration]]<br>
-* [[Offline Recording|Motion-Capture-Instructions-(Optitrack-Motive)#b-offline-recording]]<br>
-* [[Rigid-body creation in Motive|Motion-Capture-Instructions-(Optitrack-Motive)#c-rigid-body-creation-in-motive]]<br>
-* [[Online rigid body pose publishing in Motive|Motion-Capture-Instructions-(Optitrack-Motive)#d-online-rigid-body-pose-publishing-in-motive]]<br>
-* [[Reading the published pose using a ROS node|Motion-Capture-Instructions-(Optitrack-Motive)#e-reading-the-published-pose-using-a-ros-node]]<br>
+Index
+-----
+[[A. Start And Calibration|Motion-Capture-Instructions-(Optitrack-Motive)#a-start-and-calibration]]<br>
+[[B. Offline Recording|Motion-Capture-Instructions-(Optitrack-Motive)#b-offline-recording]]<br>
+[[C. Rigid-body creation in Motive|Motion-Capture-Instructions-(Optitrack-Motive)#c-rigid-body-creation-in-motive]]<br>
+[[D. Online rigid body pose publishing in Motive|Motion-Capture-Instructions-(Optitrack-Motive)#d-online-rigid-body-pose-publishing-in-motive]]<br>
+[[E. Reading the published pose using a ROS node|Motion-Capture-Instructions-(Optitrack-Motive)#e-reading-the-published-pose-using-a-ros-node]]<br>
 
 A. Start and Calibration
 ----------------------------------
@@ -85,7 +87,7 @@ E. Reading the published pose using a ROS node
 **2.** Type: 
 ```
 $ roscd mocap_optitrack/config
-$ vi mocap.yaml
+$ gedit mocap.yaml
 ```
    By editing this file you can change the topic name and the rigid bodies you want to publish
 

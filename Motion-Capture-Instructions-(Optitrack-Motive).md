@@ -74,18 +74,18 @@ D. Online rigid body pose publishing in Motive:
 
 E. Reading the published pose using a ROS node
 ----------------------------------------------
-**0.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin_workspace (in the "src" folder)
+**1.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin_workspace (in the "src" folder)
 
-**0.** Type: 
+**2.** Type: 
 ```
 $ roscd mocap_optitrack/config
 $ vi mocap.yaml
 ```
    By editing this file you can change the topic name and the rigid bodies you want to publish.
 
-**0.** Compile using catkin_make
+**3.** Compile using catkin_make
 
-**0.** Use the launch file to launch the node:
+**4.** Use the launch file to launch the node:
 ```
 $ roslaunch mocap_optitrack mocap.launch
 ```

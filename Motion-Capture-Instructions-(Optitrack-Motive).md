@@ -57,7 +57,7 @@ B. Offline Recording
 **Remark 3**: You can group together sets of markers by creating Rigid bodies, check point C
 
 
-C. Rigid-body creation in Motive:
+C. Rigid-body creation in Motive
 ---------------------------------
 
 **1.** In Motive, under "View" select "Rigid Body Properties"
@@ -69,7 +69,7 @@ C. Rigid-body creation in Motive:
    you are adding. The ID is the number contained in the "Name" under "General Properties"
    
    
-D. Online rigid body pose publishing in Motive:
+D. Online rigid body pose publishing in Motive
 -----------------------------------------------
 **1.** To set up the publishing you can also check <http://wiki.ros.org/mocap_optitrack>. Here is a brief summary updated to the latest Motive version, but on the website you find some useful pictures as a reference (beware that on the website the "Rigid body" is called Trackable")
 

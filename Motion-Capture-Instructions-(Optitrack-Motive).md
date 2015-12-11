@@ -1,4 +1,4 @@
-How-To for the Motion Capture System @ EMAROlab
+How-To for the MoCap System @ EMAROlab
 ================================================
 (abbr.:MoCap = motion capture)
 

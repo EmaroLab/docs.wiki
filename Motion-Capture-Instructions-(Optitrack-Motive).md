@@ -2,7 +2,7 @@ How-To for the MoCap System @ EMAROlab
 ================================================
 (abbr.:MoCap = motion capture)
 
-A. MoCap Start and Calibration
+A. Start and Calibration
 ----------------------------------
 **1.** Connect the cameras hub power plug to the socket (verify that the cameras LED and screen are turning on)
 

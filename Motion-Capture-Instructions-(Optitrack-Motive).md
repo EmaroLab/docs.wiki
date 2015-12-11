@@ -2,6 +2,12 @@ How-To for the MoCap System @ EMAROlab
 ================================================
 (abbr.:MoCap = motion capture)
 
+* [[Start And Calibration|Motion-Capture-Instructions-(Optitrack-Motive)#a-start-and-calibration]]<br>
+* [[Offline Recording|Motion-Capture-Instructions-(Optitrack-Motive)#b-offline-recording]]<br>
+* [[Rigid-body creation in Motive|Motion-Capture-Instructions-(Optitrack-Motive)#c-rigid-body-creation-in-motive]]<br>
+* [[Online rigid body pose publishing in Motive|Motion-Capture-Instructions-(Optitrack-Motive)#d-online-rigid-body-pose-publishing-in-motive]]<br>
+* [[Reading the published pose using a ROS node|Motion-Capture-Instructions-(Optitrack-Motive)#e-reading-the-published-pose-using-a-ros-node]]<br>
+
 A. Start and Calibration
 ----------------------------------
 **1.** Connect the cameras hub power plug to the socket (verify that the cameras LED and screen are turning on)

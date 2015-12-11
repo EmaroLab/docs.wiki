@@ -1,17 +1,17 @@
-How-To for the MoCap System @ EMAROlab
-================================================
+# How-To for the MoCap System @ EMAROlab
+
 *(abbr.:MoCap = motion capture)*
 
-Index
------
+### Index
+
 [[A. Start And Calibration|Motion-Capture-Instructions-(Optitrack-Motive)#a-start-and-calibration]]<br>
 [[B. Offline Recording|Motion-Capture-Instructions-(Optitrack-Motive)#b-offline-recording]]<br>
 [[C. Rigid-body creation in Motive|Motion-Capture-Instructions-(Optitrack-Motive)#c-rigid-body-creation-in-motive]]<br>
 [[D. Online rigid body pose publishing in Motive|Motion-Capture-Instructions-(Optitrack-Motive)#d-online-rigid-body-pose-publishing-in-motive]]<br>
 [[E. Reading the published pose using a ROS node|Motion-Capture-Instructions-(Optitrack-Motive)#e-reading-the-published-pose-using-a-ros-node]]<br>
 
-A. Start and Calibration
-----------------------------------
+## A. Start and Calibration
+
 **1.** Connect the cameras hub power plug to the socket (verify that the cameras LED and screen are turning on)
 
 **2.** On the dedicated desktop PC open the "Motive" program.
@@ -31,11 +31,10 @@ A. Start and Calibration
 
 **9.** Click on "Help->Show Quick Start"
 
-**10.** Click on "Open Camera Calibration", and select the calibration file saved at point 6
+**10.** Click on "Open Camera Calibration", and select the calibration file saved at point## b
 
+## B. Offline Recording
 
-B. Offline Recording
---------------------
 **1.** Start positioning your markers in the MoCap area
 
 **2.** Click on the typical red recording button :red_circle: to start an acquisition
@@ -57,8 +56,7 @@ B. Offline Recording
 **Remark 3**: You can group together sets of markers by creating Rigid bodies, check point C
 
 
-C. Rigid-body creation in Motive
----------------------------------
+## C. Rigid-body creation in Motive
 
 **1.** In Motive, under "View" select "Rigid Body Properties"
 
@@ -69,8 +67,8 @@ C. Rigid-body creation in Motive
    you are adding. The ID is the number contained in the "Name" under "General Properties"
    
    
-D. Online rigid body pose publishing in Motive
------------------------------------------------
+## D. Online rigid body pose publishing in Motive
+
 **1.** To set up the publishing you can also check <http://wiki.ros.org/mocap_optitrack>. Here is a brief summary updated to the latest Motive version, but on the website you find some useful pictures as a reference (beware that on the website the "Rigid body" is called Trackable")
 
 **2.** Open the "Streaming Properties" pane in Tracking Tools and enable the "Broadcast Frame Data" checkbox. Set the "Stream Rigid Bodies" option to "True" if it's not set already
@@ -80,8 +78,8 @@ D. Online rigid body pose publishing in Motive
 **4.** Unless the machine running Tracking Tools has multiple network interfaces, the "Local Interface" may be set as "Preferred". The "Multicast Interface" should be set to the address of the machine running the mocap_optitrack node (that we will set up in point E)
 
 
-E. Reading the published pose using a ROS node
-----------------------------------------------
+## E. Reading the published pose using a ROS node
+
 **1.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin workspace (in the "src" folder)
 
 **2.** Type: 

@@ -1,0 +1,1 @@
+<img src="https://github.com/EmaroLab/docs/blob/master/img/emarolab-logo/emaroLab_oneline.png" height="20">

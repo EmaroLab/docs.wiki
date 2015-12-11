@@ -32,7 +32,7 @@ B. Offline Recording
 
 **2.** Click on the typical red recording button to start an acquisition
 
-**3.** ...RECORDING...
+**3.** ...*RECORDING*...
 
 **4.** Click again on the button to stop recording
 
@@ -74,7 +74,7 @@ D. Online rigid body pose publishing in Motive:
 
 E. Reading the published pose using a ROS node
 ----------------------------------------------
-**1.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin_workspace (in the "src" folder)
+**1.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin workspace (in the "src" folder)
 
 **2.** Type: 
 ```

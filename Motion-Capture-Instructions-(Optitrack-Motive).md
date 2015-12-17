@@ -75,10 +75,26 @@
 
 **3.** Set "Type" to "Multicast", the ports should be left as-is
 
-**4.** Unless the machine running Tracking Tools has multiple network interfaces, the "Local Interface" may be set as "Preferred". The "Multicast Interface" should be set to the address of the machine running the mocap_optitrack node (that we will set up in point E)
+**4.** Unless the machine running Tracking Tools has multiple network interfaces, the "Local Interface" may be set as "Preferred". The "Multicast Interface" should be set to the **IP address of the machine running the mocap_optitrack node** (that we will set up in point E)
 
 
 ## E. Reading the published pose using a ROS node
+
+### Set Up Network
+
+If you are running a **Virtual machine** go to network settings and set the adapter to **Bridged** instead of NAT.
+
+![VBox Network Settings]()
+
+**1.** In your linux machine, got to "Network settings -> Edit Connection -> IPv4 settings". 
+
+**2.** Set IP address manually. Available IP address should be confirmed from lab.
+
+**3.** Save the settings and reconnect to the network.
+
+**4.** Type `ipconfig` on a terminal to check that IP address has been updated correctly.
+
+### Configure and Launch the ROS Node 
 
 **1.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin workspace (in the "src" folder)
 
@@ -94,4 +110,9 @@ $ gedit mocap.yaml
 **4.** Use the launch file to launch the node:
 ```
 $ roslaunch mocap_optitrack mocap.launch
+```
+
+**5.** With default configuration, following command should list position and orientation of rigid body on the screen
+```
+rostopic echo /Robot_1/pose
 ```

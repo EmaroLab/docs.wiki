@@ -84,7 +84,9 @@
 
 If you are running a **Virtual machine** go to network settings and set the adapter to **Bridged** instead of NAT.
 
-![VBox Network Settings]()
+<p align="center">
+  <img src="https://github.com/EmaroLab/docs/blob/master/img/wiki/mocap/vbox_cropd.png" />
+</p>
 
 **1.** In your linux machine, got to "Network settings -> Edit Connection -> IPv4 settings". 
 

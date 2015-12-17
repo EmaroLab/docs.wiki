@@ -7,4 +7,4 @@ Why collect them here instead of searching on the web? Two reasons mainly: skip 
 
 ### LaTeX
 * [Detexify](http://detexify.kirelabs.org/classify.html)
-  Need a particular symbol and don't know what is the code in LaTeX and which package contains it. Try this.
+  Need a particular symbol and don't know what is the code in LaTeX and which package contains it? Try this.

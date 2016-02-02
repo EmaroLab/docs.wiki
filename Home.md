@@ -2,6 +2,10 @@ Welcome to the docs wiki!
 
 You can also navigate the pages using the list on the right :arrow_forward: 
 
+##Guidelines
+
+List of [[Guidelines|Guidelines]] to keep tidy the repositories and workspaces organization.
+
 ## Utils
 
 Collection of [[Tools and Utilities|Tools-and-Utilities]]

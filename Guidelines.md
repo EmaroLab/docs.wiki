@@ -21,4 +21,4 @@ ros_ws/
 
 ## Rules for ReadMe creation
 
-For each project you have to follow this [[ReadMe.md|ReadMe.md]] example.
+For each project you have to follow this [[ReadMe.md|https://github.com/EmaroLab/docs/blob/master/ReadMeTemplate.md]] example.

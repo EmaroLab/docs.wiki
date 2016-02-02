@@ -26,4 +26,4 @@ For each project you have to follow this [[ReadMe.md|https://github.com/EmaroLab
 
 ## Rules for gitignore
 
-It is advised to use the following [[.gitignore|https://github.com/EmaroLab/docs/blob/master/gitignore_template]].
+It is advised to use this [[.gitignore|https://github.com/EmaroLab/docs/blob/master/gitignore_template]] to keep projects tidy and clean.

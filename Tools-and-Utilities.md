@@ -4,7 +4,7 @@ Why collect them here instead of searching on the web? Two reasons mainly: skip 
 ### Diagrams
 * [draw.io](https://www.draw.io)
   Draw all types of diagrams with a huge set of shapes, from classic flowchart to Android and iOS phone shapes and graphic elements, to UML and more.  
-LaTeX compatible: check on *draw.io* for: *Extras*→*Mathematical Typesetting*, enable it, and write your latex code between double '$' (e.g. `$$x^2$$`).
+LaTeX compatible: check on *draw.io* for: *Extras*→*Mathematical Typesetting*, enable it, and write your latex code between double '$' (e.g. `$$x^2$$`), then export diagram as PDF and you're ready to go.
 
 ### LaTeX
 * [Detexify](http://detexify.kirelabs.org/classify.html)

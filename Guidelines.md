@@ -8,7 +8,8 @@ ros_ws/
 │   │   ├── sub_package_1
 │   │   ├── sub_package_2
 │   │   ├── ...
-│   │   └── common_msgs_package
+│   │   ├── common_msgs_package
+│   │   └── doc
 │   │  
 │   └── (...other packages...)
 │

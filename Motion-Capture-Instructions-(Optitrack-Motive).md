@@ -98,6 +98,13 @@ If you are running a **Virtual machine** go to network settings and set the adap
 
 ### Configure and Launch the ROS Node 
 
+```
+**********************************************************************************
+WARNING: If you're using more than one rigid body please read the note at the end!
+**********************************************************************************
+```
+
+
 **1.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin workspace (in the "src" folder)
 
 **2.** Type: 
@@ -117,4 +124,16 @@ $ roslaunch mocap_optitrack mocap.launch
 **5.** With default configuration, following command should list position and orientation of rigid body on the screen
 ```
 rostopic echo /Robot_1/pose
+```
+
+
+
+**Note**
+
+In the file `mocap_datapackets.cpp`, in the function parse(), the program does not add the counter for buffer exactly and this causes the program to crash. To fix this error we need to add `seek(2)` after the `seek(sizeof(float))` like this:
+
+```c++
+//skip mean marker error
+seek(sizeof(float));
+seek(2);
 ```

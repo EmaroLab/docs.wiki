@@ -130,7 +130,7 @@ rostopic echo /Robot_1/pose
 
 **IMPORTANT!!! Note**
 
-In the file `mocap_datapackets.cpp`, in the function parse(), the program does not add the counter for buffer exactly and this causes the program to crash. To fix this error we need to add `seek(2)` after the `seek(sizeof(float))` like this:
+In the file `mocap_datapackets.cpp`, in the function *parse()*, the program does not add the counter for buffer exactly and this causes the program to crash. To fix this error we need to add `seek(2)` after the `seek(sizeof(float))` like this:
 
 ```c++
 //skip mean marker error

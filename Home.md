@@ -13,3 +13,5 @@ Collection of [[Tools and Utilities|Tools-and-Utilities]]
 ## Tutorials
 
 [[Motion Capture Instructions (Optitrack Motive)|Motion-Capture-Instructions-(Optitrack-Motive)]]
+
+[[Husqvarna HRP Instructions|Husqvarna HRP Instructions]]

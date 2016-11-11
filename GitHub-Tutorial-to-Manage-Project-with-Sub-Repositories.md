@@ -1,6 +1,6 @@
 # Overview:
 
-this guide tells you how to create a repository that is composed by sub repositories. This is used within ROS architecture to collect in a single folder several and independent packages that can be used together. 
+this guide tells you how to create a repository that is composed by sub-repositories (sub-modules). This is used within ROS architecture to collect in a single folder several and independent packages that can be used together. 
 
 Usually the parent repository (the projects) contains the documentations, ROS launchers and the link to the repository of each sub-module. This link is static (a snapshot) and it is set during project creation. Nevertheless, you can update this link during project cloning.
 

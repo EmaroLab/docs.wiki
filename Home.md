@@ -8,7 +8,8 @@ List of [[Guidelines|Guidelines]] to keep tidy the repositories and workspaces o
 
 ## Utils
 
-Collection of [[Tools and Utilities|Tools-and-Utilities]]
+- Collection of [[Tools and Utilities|Tools-and-Utilities]]
+- [[GitHub Tutorial to Manage Project with SubRepositories|GitHub Tutorial to Manage Project with SubRepositories]]
 
 ## Tutorials
 

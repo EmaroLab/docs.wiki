@@ -29,10 +29,10 @@ to clone and update your project on local machine:
 - initialise all sub-modules at once:
 
 		git submodule update --init --recursive --remote
-- update all files and checkout to a specific branch:
+- update all files and checkout to a specific branch (master in this case):
 
 		git submodule foreach git pull origin master
 		git submodule foreach git checkout master
 
 ## To make change on the sub modules
-every time you want to change something inside the sub modules do it from the sub-repository (not from the parent project repository) in order to have consistent commit and push. 
+every time you want to change something inside the sub modules do it from the sub-repository (not from the parent project repository) in order to have consistent commit and push. Than, if you wish commit and push parent repository to update the snapshot to those updated sub-modules.  

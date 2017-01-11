@@ -1,38 +1,45 @@
 # Overview:
 
-this guide tells you how to create a repository that is composed by sub-repositories (sub-modules). This is used within ROS architecture to collect in a single folder several and independent packages that can be used together. 
+This guide tells you how to create a repository that is composed by sub-repositories (**submodules**). This is convenient while working on large projects in ROS to collect in a single repository several independent packages that are being used together. Hence, avoiding to download each repository singularly and ensuring a tested and stable version is used.
 
-Usually the parent repository (the projects) contains the documentations, ROS launchers and the link to the repository of each sub-module. This link is static (a snapshot) and it is set during project creation. Nevertheless, you can update this link during project cloning.
+Usually the parent repository (the project) should contain the documentation, ROS launchers and a link to each submodule repository. This link is a static **snapshot** and it is set during project creation. Nevertheless, you can update this link during project cloning.
 
-## Create a Project
-to create a project in github (as a snapshot sub-modules):
-- create a new repository from web
-- clone this (empty) repository in you machine:
+## Create a Project as a collection of subprojects
+To create a new project in Github:
+- Create a new repository from web
+- Clone this (empty) repository to you machine:
 
 		git clone <https://github.com/proj>
-- add sub repositories to this project by typing (for each repository): 
+
+- You can add a subrepository by typing: 
 
 		git submodule add -b <branch_name> <https://github.com/submodul/rep1>
-- push those changes:
+Repeat for all desired submodules.
+- Push those changes:
 
 		git commit -m "comment"
 		git push origin master
 
 ## Clone the Project
-to clone and update your project on local machine:
-- clone the project:
+To clone and update your project on your machine:
+- Clone the project:
 
 		git clone <https://github.com/proj>
-- go into the cloned folder:
+- Go into the project folder:
 
 		cd proj
-- initialise all sub-modules at once:
+- Initialize all submodules at once:
 
 		git submodule update --init --recursive --remote
-- update all files and checkout to a specific branch (master in this case):
+- Update all files and checkout to a specific branch (master in this case):
 
 		git submodule foreach git pull origin master
 		git submodule foreach git checkout master
 
-## To make changes on the sub modules
-every time you want to change something inside the sub modules do it from the sub-repository (not from the parent project repository) in order to have consistent commit and push. Than, if you wish commit and push parent repository to update the snapshot to those updated sub-modules.  
+## Modifying submodules
+Every time you want to change something inside a submodule, do it in its original repository in order to have consistent commit and push. Then update the snapshot in your parent project using:
+
+                git submodule foreach git pull origin master
+		git submodule foreach git checkout master
+
+This is useful also if you depend on a third-party submodule and you want to update your project to a newer version.

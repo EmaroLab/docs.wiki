@@ -28,10 +28,10 @@ To clone and update your project on your machine:
 - Go into the project folder:
 
 		cd proj
-- Initialize all submodules at once:
+- Initialize all submodules:
 
 		git submodule update --init --recursive --remote
-- Update all files and checkout to a specific branch (master in this case):
+- Update all files and checkout to a specific branch (e.g., master):
 
 		git submodule foreach git pull origin master
 		git submodule foreach git checkout master
@@ -39,7 +39,7 @@ To clone and update your project on your machine:
 ## Modifying submodules
 Every time you want to change something inside a submodule, do it in its original repository in order to have consistent commit and push. Then update the snapshot in your parent project using:
 
-                git submodule foreach git pull origin master
+		git submodule foreach git pull origin master
 		git submodule foreach git checkout master
 
 This is useful also if you depend on a third-party submodule and you want to update your project to a newer version.

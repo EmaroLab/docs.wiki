@@ -24,7 +24,7 @@
 Source: HUSQVARNA AUTOMOWER® 420/430X/450X OPERATOR’S MANUAL
 
 # How to disable the loop wire check
-Loop wire: The boundary wire system makes sure the HRP always stays inside its boundaries in all weather and land conditions. It is also very easy to set the boundaries and define your cutting area. If you do not want to use HRP robot with loop wire follow these steps:
+Loop wire: The boundary wire system makes sure the HRP always stays inside its boundaries. By default, the HRP checks for the presence of the loop wire at startup and does not work move without. If you want to disable the loop wire check follow these steps:
 
 1. Access the control panel by pressing the STOP button
 2. Enter the PIN (default is 1111)
@@ -39,31 +39,28 @@ Loop wire: The boundary wire system makes sure the HRP always stays inside its b
 11. Close the lid to reload the STOP button
 
 # How to drive the HRP using ROS
-0. Install ROS (http://www.ros.org/) on the target computer (i.e., the computer to be connected to the HRP)
+0. Set up the target computer (i.e., the computer to be connected to the HRP), make sure it has a working ROS installation (http://www.ros.org/)
 1. Get the package **hrp.2015-11-27-11-45.tar.gz** from the EMAROlab staff
 2. Unpack and build the ROS package **hrp.2015-11-27-11-45.tar.gz** on the target computer.  
-    You might need to install some packages if you don't already have them in your computer.
+    You might need to install some packages if you don't already have them in your computer. Please check below for additional information
+3. Connect the target computer to the HRP with a USB cable
+4. Make sure that the `serialPort` and `i2cbus` defined in the launch file (`am_driver/launch/automower_hrp_tracking.launch`) match those on the target computer
+5. Activate the USB port communication with the command `sudo chmod 666 /dev/ttyACM0`
+6. Run `rosrun am_driver am_driver_node`
+7. Disable the loop wire check (follow the procedure in the related Section)
 
-[for `nmea_msgs`]
+To teleoperate the HRP using the keyboard, run `rosrun am_control key_teleop.py`
+
+## Known build errors for the ROS package hrp.2015-11-27-11-45.tar.gz
+### Missing `nmea_msgs`
 1. go to https://github.com/ros-drivers/nmea_msgs
 2. download the folder in the `src` folder of your `catkin `workspace
 3. build the `catkin` workspace
-•	For CGAL installation for linux follow the following steps
-o	For instance in debian/Ubuntu, use apt-get in the following way:sudo apt-get install libcgal-dev
-o	To get the demos use:sudo apt-get install libcgal-demo
-Connect the USB cable from the robot to the PC
-Make sure that the serialPort and i2cbus defined in the launch file (am_driver/launch/automower_hrp_tracking.launch) match those on your target computer.
-Activate the USB port communication using the next command:sudo chmod 666 /dev/ttyACM0
-Run the ROS program rosrun am_driver am_driver_node
-Follow the steps to run the HRP robot without loop wire.
-For teleoperation with the keyboard run the ROS program: rosrun am_control key_teleop.py
 
-- Unpack and build the delivered HRP package on the target computer
-- Connect the USB cable from the robot to the PC
-- Make sure that the serialPort and i2cbus defined in the launch file (am_driver/launch/automower_hrp_tracking.launch) match those on your target computer.
-- Activate the USB port communication using the next command:`sudo chmod 666 /dev/ttyACM0`
-- Run the ROS program `rosrun am_driver am_driver_node`
-- For teleoperation with the keyboard run the ROS program: `rosrun am_control key_teleop.py`
+### Missing `libcgal`
+1. `sudo apt-get install libcgal-dev`
+2. `sudo apt-get install libcgal-demo`
+
 
 
 # Published topics: 

@@ -62,14 +62,14 @@ To teleoperate the HRP using the keyboard, run `rosrun am_control key_teleop.py`
 2. `sudo apt-get install libcgal-demo`
 
 ## Published topics
-* /odom                   - position of the HRP given by encoder data 
-* /loop                   - status of boundary loop sensors
-* /sensor_status          - status of collision sensors 
-* /wheel_encoder          - ticks read from the HRP
+* `/odom`                   - position of the HRP given by encoder data 
+* `/loop`                   - status of boundary loop sensors
+* `/sensor_status`          - status of collision sensors 
+* `/wheel_encoder`          - ticks read from the HRP
 
 ## Subscribed topics
-* /cmd_vel            - speed to assign to HRP (linear and angular)
-* /cmd_mode           - control mode for HRP
+* `/cmd_vel`            - speed to assign to HRP (linear and angular)
+* `/cmd_mode`           - control mode for HRP
 
 # Authors:
 

@@ -8,30 +8,45 @@
 2. On the HRP, set the main switch in position 1
 3. Place the HRP in the charging station to charge its battery
 
-# Safety information
-## STOP Button
-Press the red STOP button on top of the HRP to stop it when it is running. When the STOP button is pressed a hatch opens, behind which there is a control panel. The STOP button remains depressed until the cover is closed again.
+## How to remove the HRP from the charging station
+1. Press the red STOP button on top of the HRP
+2. Pull the HRP out of the charging station. **Do not lift the HRP while it is parked in the charging station.**
 
-**IMPORTANT INFORMATION**:
-Do not lift the robotic lawnmower when it is parked in the charging station. It can damage the charging station and/or the robotic lawnmower. Press STOP and instead  first pull the robotic lawnmower out of the charging station before lifting it.
+## How to access the control panel
+1. Press the red STOP button on top of the HRP
+
+## How to stop the HRP while moving
+1. Press the red STOP button on top of the HRP
+2. Close the lid to reload the STOP button before driving the HRP again
 
 Source: HUSQVARNA AUTOMOWER® 420/430X/450X OPERATOR’S MANUAL
 
-# Run the HRP robot without wire
+# How to disable the loop wire check
+Loop wire: The boundary wire system makes sure the HRP always stays inside its boundaries in all weather and land conditions. It is also very easy to set the boundaries and define your cutting area. If you do not want to use HRP robot with loop wire follow these steps:
+1. Access the control panel by pressing the STOP button
+2. Enter the PIN (default is 1111)
+3. Press the "MENU" button once to access the menu
+4. Press and hold "7" and "9" simultaneously until a new item pops up in the menu... it typically takes about 2 seconds
+5. Press "OK" to access the hidden menu
+6. Navigate to "Special Settings" and press "OK"
+7. Press "OK" to select "Override loop detection"
+8. Press "OK" to confirm this setting
+9. Press "BACK" multiple times until you are back to the main menu
+10. Press the "START" button
+11. Close the lid to reload the STOP button
 
-- Open the LID pressing the STOP button
-- Enter the PIN (by default is 1111).
-- Press "MENU" button once to bring the menu.
-- Now, press and hold "7" and "9" simultaneously until a new item pops up in the menu...typically 2 seconds.
-- Press "OK" to access the hidden menu.
-- Navigate to "Special Settings" and press "OK"
-- Press "OK" to select "Override loop detection"
-- Press "OK" to confirm this setting.
-- Press "BACK" multiple times until you are out of the menus.
-- In the menu, press the "START" button.
-- Close the LID (i.e. the STOP button needs to be in high position)
-
-# How to use ROS in the HRP robot using a USB cable.
+# How to drive the HRP using ROS
+1. Unpack and build the delivered HRP package on the target computer. You might need to install some packages if you don't already have them in your computer. For example;
+•	For nmea_msgs go to link https://github.com/ros-drivers/nmea_msgs and download the folder in src folder of your catkin workspace. After that build the catkin work space.
+•	For CGAL installation for linux follow the following steps
+o	For instance in debian/Ubuntu, use apt-get in the following way:sudo apt-get install libcgal-dev
+o	To get the demos use:sudo apt-get install libcgal-demo
+Connect the USB cable from the robot to the PC
+Make sure that the serialPort and i2cbus defined in the launch file (am_driver/launch/automower_hrp_tracking.launch) match those on your target computer.
+Activate the USB port communication using the next command:sudo chmod 666 /dev/ttyACM0
+Run the ROS program rosrun am_driver am_driver_node
+Follow the steps to run the HRP robot without loop wire.
+For teleoperation with the keyboard run the ROS program: rosrun am_control key_teleop.py
 
 - Unpack and build the delivered HRP package on the target computer
 - Connect the USB cable from the robot to the PC

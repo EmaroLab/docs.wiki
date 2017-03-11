@@ -41,8 +41,8 @@ Loop wire: The boundary wire system makes sure the HRP always stays inside its b
 # How to drive the HRP using ROS
 0. Set up the target computer (i.e., the computer to be connected to the HRP), make sure it has a working ROS installation (http://www.ros.org/)
 1. Get the package **hrp.2015-11-27-11-45.tar.gz** from the EMAROlab staff
-2. Unpack and build the ROS package **hrp.2015-11-27-11-45.tar.gz** on the target computer.  
-    You might need to install some packages if you don't already have them in your computer. Please check below for additional information
+2. Unpack and build the ROS package **hrp.2015-11-27-11-45.tar.gz** on the target computer  
+    You might need to install some packages if you don't already have them in your computer. Please check below for additional information.
 3. Connect the target computer to the HRP with a USB cable
 4. Make sure that the `serialPort` and `i2cbus` defined in the launch file (`am_driver/launch/automower_hrp_tracking.launch`) match those on the target computer
 5. Activate the USB port communication with the command `sudo chmod 666 /dev/ttyACM0`
@@ -51,7 +51,7 @@ Loop wire: The boundary wire system makes sure the HRP always stays inside its b
 
 To teleoperate the HRP using the keyboard, run `rosrun am_control key_teleop.py`
 
-## Known build errors for the ROS package hrp.2015-11-27-11-45.tar.gz
+## Known build errors
 ### Missing `nmea_msgs`
 1. go to https://github.com/ros-drivers/nmea_msgs
 2. download the folder in the `src` folder of your `catkin `workspace
@@ -61,20 +61,16 @@ To teleoperate the HRP using the keyboard, run `rosrun am_control key_teleop.py`
 1. `sudo apt-get install libcgal-dev`
 2. `sudo apt-get install libcgal-demo`
 
-
-
-# Published topics: 
-
-* /odom                   - position of robot given encoder data 
+## Published topics
+* /odom                   - position of the HRP given by encoder data 
 * /loop                   - status of boundary loop sensors
 * /sensor_status          - status of collision sensors 
-* /wheel_encoder          - ticks read from the automower
+* /wheel_encoder          - ticks read from the HRP
 
-# Subscribed topics:
+## Subscribed topics
+* /cmd_vel            - speed to assign to HRP (linear and angular)
+* /cmd_mode           - control mode for HRP
 
-* /cmd_vel            - speed to assign to mower (linear and angular)
-* /cmd_mode           - mode of control for mower 
+# Authors:
 
-# Author:
-
-This tutorial has been written by Luis Enrique Coronado Zuniga.
+This tutorial has been written by Luis Enrique Coronado Zuniga and revised by Anum Rehman.

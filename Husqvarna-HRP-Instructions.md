@@ -1,10 +1,16 @@
-# General information:
-- **Turn on the robot**: Set the main switch in 1 position
-- **Turn off the robot**: Set the main switch in 0 position
+# General information
+## How to turn ON/OFF the HRP
+- **Turn ON the HRP**: Set the main switch in position 1
+- **Turn OFF the HRP**: Set the main switch in position 0
 
-- **Charging the Battery**: As soon as the charging station is connected, it is possible to charge the robotic lawnmower. Set the main switch in position 1. Place the robotic lawnmower in the charging station to charge the battery.
+## How to charge the HRP
+1. Connect the charging station
+2. On the HRP, set the main switch in position 1
+3. Place the HRP in the charging station to charge its battery
 
-- **STOP Button**: The STOP button on top of the robotic lawnmower is mainly used to stop the mower when it is running. When the STOP button is pressed a hatch opens, behind which there is a control panel. The STOP button remains depressed until the cover is closed again.
+# Safety information
+## STOP Button
+Press the red STOP button on top of the HRP to stop it when it is running. When the STOP button is pressed a hatch opens, behind which there is a control panel. The STOP button remains depressed until the cover is closed again.
 
 **IMPORTANT INFORMATION**:
 Do not lift the robotic lawnmower when it is parked in the charging station. It can damage the charging station and/or the robotic lawnmower. Press STOP and instead  first pull the robotic lawnmower out of the charging station before lifting it.

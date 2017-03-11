@@ -29,7 +29,7 @@ Loop wire: The boundary wire system makes sure the HRP always stays inside its b
 1. Access the control panel by pressing the STOP button
 2. Enter the PIN (default is 1111)
 3. Press the "MENU" button once to access the menu
-4. Press and hold "7" and "9" simultaneously until a new item pops up in the menu... it takes about 2 seconds
+4. Press and hold "7" and "9" simultaneously until a new item pops up in the menu (typically, 2 seconds)
 5. Press "OK" to access the hidden menu
 6. Navigate to "Special Settings" and press "OK"
 7. Press "OK" to select "Override loop detection"
@@ -41,9 +41,9 @@ Loop wire: The boundary wire system makes sure the HRP always stays inside its b
 # How to drive the HRP using ROS
 0. Install ROS (http://www.ros.org/) on the target computer (i.e., the computer to be connected to the HRP)
 1. Get the package **hrp.2015-11-27-11-45.tar.gz** from the EMAROlab staff
-2. Unpack and build the ROS package **hrp.2015-11-27-11-45.tar.gz** on the target computer. You might need to install some packages if you don't already have them in your computer. For example:
-
-    a. [for `nmea_msgs`] go to https://github.com/ros-drivers/nmea_msgs
+2. Unpack and build the ROS package **hrp.2015-11-27-11-45.tar.gz** on the target computer.
+    You might need to install some packages if you don't already have them in your computer.
+3. [for `nmea_msgs`] go to https://github.com/ros-drivers/nmea_msgs
     b. download the folder in the `src` folder of your `catkin `workspace
     c. build the `catkin` workspace
 •	For CGAL installation for linux follow the following steps

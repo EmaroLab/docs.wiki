@@ -42,7 +42,9 @@ Loop wire: The boundary wire system makes sure the HRP always stays inside its b
 0. Install ROS (http://www.ros.org/) on the target computer (i.e., the computer to be connected to the HRP)
 1. Get the package **hrp.2015-11-27-11-45.tar.gz** from the EMAROlab staff
 2. Unpack and build the ROS package **hrp.2015-11-27-11-45.tar.gz** on the target computer. You might need to install some packages if you don't already have them in your computer. For example:
-    a. For nmea_msgs go to https://github.com/ros-drivers/nmea_msgs and download the folder in src folder of your catkin workspace. After that build the catkin work space.
+
+    a. [for nmea_msgs] go to https://github.com/ros-drivers/nmea_msgs
+    b. download the folder in the 'src' folder of your catkin workspace. After that build the catkin work space.
 •	For CGAL installation for linux follow the following steps
 o	For instance in debian/Ubuntu, use apt-get in the following way:sudo apt-get install libcgal-dev
 o	To get the demos use:sudo apt-get install libcgal-demo

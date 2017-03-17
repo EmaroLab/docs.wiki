@@ -61,6 +61,15 @@ To teleoperate the HRP using the keyboard, run `rosrun am_control key_teleop.py`
 1. `sudo apt-get install libcgal-dev`
 2. `sudo apt-get install libcgal-demo`
 
+### Missing `controller_manager`
+1. `sudo apt-get install ros-<version>-controller_manager`
+
+### Missing `gazebo_ros_control`
+1. `sudo apt-get install ros-<version>-gazebo-ros-pkgs ros-<version>-gazebo-ros-control`
+
+### Errors in the packages `am_gazebo`
+If you don't have to use the `gazebo` model of the HRP, you can remove all `am_gazebo_*` folders from the `hrp` ROS package.
+
 ## Published topics
 * `/odom`                   - position of the HRP given by encoder data 
 * `/loop`                   - status of boundary loop sensors
@@ -73,4 +82,4 @@ To teleoperate the HRP using the keyboard, run `rosrun am_control key_teleop.py`
 
 # Authors:
 
-This tutorial has been written by Luis Enrique Coronado Zuniga and revised by Anum Rehman.
+This tutorial has been written by Luis Enrique Coronado Zuniga and revised by Anum Rehman and Erjon Hysa.

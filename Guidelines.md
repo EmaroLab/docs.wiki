@@ -19,6 +19,8 @@ ros_ws/
 
 3. When creating ROS packages, the output of the program has to be published on a topic. At least user-defined messages that are published to the **output topic**, have to be contained in the sub-package (the `common_msgs_package`) mentioned in the previous item. The input/output topics must be listed in the ReadMe.
 
+\>> [[Here|GitHub Tutorial to Manage Project with SubRepositories]] you can find a **tutorial** on how to manage a project with subrepositories. <<
+
 
 ## Rules for ReadMe creation
 

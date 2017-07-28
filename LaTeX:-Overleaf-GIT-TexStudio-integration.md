@@ -8,24 +8,24 @@ To work locally and easily use git, you can configure TexStudio to make git comm
 0. Add a git .ignore in your repository like this one (in Windows when you create the file you have to name it `.gitignore.` to be able to save it):
 
 ```
-    *.bat
-    *.gz
-    *.aux
-    *.log
-    *.bbl
-    *.blg
-    *.lot
-    *.tcp
-    *.toc
-    *.lof
+*.bat
+*.gz
+*.aux
+*.log
+*.bbl
+*.blg
+*.lot
+*.tcp
+*.toc
+*.lof
 ```
 
 0. Add a commit.bat file like this one:
 
 ```
-     git add .
-     git commit -am "Autosave %date%-%time:~0,8%"
-     git push
+git add .
+git commit -am "Autosave %date%-%time:~0,8%"
+git push
 ```
 
 0. In TexStudio, under the preferences ("Configure TexStudio"), in the *Build* menu add a new user command as in the picture:

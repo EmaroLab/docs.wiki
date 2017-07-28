@@ -1,8 +1,10 @@
+This tutorial will guide through the process of having TexStudio able to push commit to the repository created by the Overleaf, , the online LaTeX editor.
+
 ## Prerequisites
 You will need **git** installed on your system (to be able to use the `git` command) and **TexStudio**.
 
 ## Instructions
-Overleaf, the online LaTeX editor, lets you git clone your projects using the "Share" button. Once you've cloned your repository you can commit and push from it and it will update your Overleaf project!
+Overleaf lets you git clone your projects using the "Share" button. Once you've cloned your repository you can commit and push from it and it will update your Overleaf project!
 To work locally and easily use git, you can configure TexStudio to make git commits using a dedicated button by following these steps:
 
 1. Add a git .ignore in your repository like this one (in Windows when you create the file you have to name it `.gitignore.` to be able to save it):

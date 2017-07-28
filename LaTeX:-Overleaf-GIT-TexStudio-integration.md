@@ -1,5 +1,5 @@
 ## Prerequisites
-You will need *git* installed on your system (to be able to use the `git` command) and *TexStudio*.
+You will need **git** installed on your system (to be able to use the `git` command) and **TexStudio**.
 
 ## Instructions
 Overleaf, the online LaTeX editor, lets you git clone your projects using the "Share" button. Once you've cloned your repository you can commit and push from it and it will update your Overleaf project!
@@ -28,9 +28,9 @@ git commit -am "Autosave %date%-%time:~0,8%"
 git push
 ```
 
-3. In TexStudio, under the preferences ("Configure TexStudio"), in the *Build* menu add a new user command as in the picture:
+3. In TexStudio, under the preferences ("Configure TexStudio", check the *Advanced Mode* box), in the **Build** menu add a new user command as in the picture:
 ![git commit command](https://i.stack.imgur.com/Rwbfw.png) 
 
-4. Then in the *Toolbars* menu, from the right dropdown list go to `Tools-->User` and select the gitcommit command. Then from the left dropdown list choose a menu where you'd like to put your command button and click the blue move arrow in the middle to add it. You can even assingn an icon like the one below.
+4. Then in the **Toolbars** menu, from the right dropdown list go to `Tools-->User` and select the gitcommit command. Then from the left dropdown list choose a menu where you'd like to put your command button and click the blue move arrow in the middle to add it. You can even assingn an icon like the one below.
 
 ![git icon](https://cdn0.iconfinder.com/data/icons/octicons/1024/git-branch-128.png)

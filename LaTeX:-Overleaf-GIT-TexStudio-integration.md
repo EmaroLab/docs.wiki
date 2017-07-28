@@ -1,5 +1,5 @@
 ## Prerequisites
-You will to have git installed on your system (to be able to use the `git` command) and TexStudio.
+You will need *git* installed on your system (to be able to use the `git` command) and *TexStudio*.
 
 ## Instructions
 Overleaf, the online LaTeX editor, lets you git clone your projects using the "Share" button. Once you've cloned your repository you can commit and push from it and it will update your Overleaf project!

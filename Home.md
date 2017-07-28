@@ -10,6 +10,7 @@ List of [[Guidelines|Guidelines]] to keep tidy the repositories and workspaces o
 
 - Collection of [[Tools and Utilities|Tools-and-Utilities]]
 - [[GitHub Tutorial to Manage Project with SubRepositories|GitHub Tutorial to Manage Project with SubRepositories]]
+- [[LaTeX: Overleaf-GIT-TexStudio integration|LaTeX:-Overleaf-GIT-TexStudio-integration]]
 
 ## Tutorials
 

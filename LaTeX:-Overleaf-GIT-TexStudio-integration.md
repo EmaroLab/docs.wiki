@@ -1,4 +1,4 @@
-This tutorial will guide through the process of having TexStudio able to push commit to the repository created by the Overleaf, , the online LaTeX editor.
+This tutorial will guide through the process of having TexStudio able to push commits to the repository created by the Overleaf, the online LaTeX editor, having so the possibility of using an offline TeX editor and fully syncing your work. 
 
 ## Prerequisites
 You will need **git** installed on your system (to be able to use the `git` command) and **TexStudio**.

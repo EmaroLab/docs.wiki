@@ -17,3 +17,4 @@ List of [[Guidelines|Guidelines]] to keep tidy the repositories and workspaces o
 - [[Motion Capture Instructions (Optitrack Motive)|Motion-Capture-Instructions-(Optitrack-Motive)]]
 - [[Husqvarna HRP Instructions|Husqvarna HRP Instructions]]
 - [Kinect Calibration & Robot Attaching](https://github.com/EmaroLab/kinect_calibration)
+- [Gesture based HRP control](https://github.com/EmaroLab/docs/wiki/Gesture-based-HRP-control)

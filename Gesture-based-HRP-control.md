@@ -78,9 +78,8 @@
 
 ## Authors
 
-[Alessandro Carfì](https://github.com/ACarfi) email: alessandro.carfi@dibris.unige.it
-
-[Barbara Bruno](https://github.com/bbbruno) email: barbara.bruno@unige.it
+- [Alessandro Carfì](https://github.com/ACarfi), dept. DIBRIS Università degli Studi di Genova (Italy), alessandro.carfi@dibris.unige.it
+- [Barbara Bruno](https://github.com/bbbruno), dept. DIBRIS Università degli Studi di Genova (Italy), barbara.bruno@unige.it
 
 
 [IMU Stream]:<https://github.com/EmaroLab/imu_stream>

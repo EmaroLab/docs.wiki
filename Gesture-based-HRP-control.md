@@ -79,6 +79,7 @@
 ## Authors
 
 [Alessandro Carfì](https://github.com/ACarfi) email: alessandro.carfi@dibris.unige.it
+
 [Barbara Bruno](https://github.com/bbbruno) email: barbara.bruno@unige.it
 
 

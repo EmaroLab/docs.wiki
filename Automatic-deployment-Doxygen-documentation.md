@@ -73,7 +73,7 @@ the resulting website
 [emarolab.github.io/gesture-based-controller/](https://emarolab.github.io/gesture-based-controller/)
 
 ## Doxygen Note
-Doxygen support by default: C, C++, C#, Objective-C, IDL, Java, VHDL, PHP, Python, Tcl, Fortran, and D. If you do not use Java or Python remember to set to `NO` the `OPTIMIZE_OUTPUT_JAVA` in the Doxyfile.
+Doxygen support by default: C, C++, C#, Objective-C, IDL, Java, VHDL, PHP, Python, Tcl, Fortran, and D. If you do not use Java or Python remember to set to `NO` the `OPTIMIZE_OUTPUT_JAVA` field in the Doxyfile.
 
 ## Author
 

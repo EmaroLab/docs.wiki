@@ -105,7 +105,7 @@ WARNING: If you're using more than one rigid body please read the note at the en
 ```
 
 
-**1.** Clone the https://github.com/ros-drivers/mocap_optitrack repository in your catkin workspace (in the "src" folder)
+**1.** Clone the https://github.com/ros-drivers/mocap_optitrack/tree/new-and-old-support/src repository in your catkin workspace (in the "src" folder)
 
 **2.** Type: 
 ```

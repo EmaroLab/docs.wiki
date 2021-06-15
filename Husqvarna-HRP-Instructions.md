@@ -62,7 +62,7 @@ Now you can SSH into the onboard pc through ethernet using the command:
 
 `ssh emarolab@10.42.0.1`
 
-the ssh password is "Husqvarna". Now on the onboard dash type 
+the ssh password is "husqvarna". Now on the onboard dash type 
 
 `ifconfig`
 

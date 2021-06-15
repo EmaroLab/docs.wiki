@@ -38,6 +38,36 @@ Loop wire: The boundary wire system makes sure the HRP always stays inside its b
 10. Press the "START" button
 11. Close the lid to reload the STOP button
 
+# How to connect to the onboard PC
+Connect your PC to the Husqvarna using an ethernet cable.
+
+## Identity IP on Windows
+Open the command line and type
+
+`arp -a`
+
+this command will print for each network to which you are connected the list of IPs registered on the network. Check under the ethernet connection (it should be identified by the IP 10.42.x.xxx) and identify the only dynamic IP (It could be 10.42.0.1). 
+
+## Identity IP on Linux
+
+1. Type `$ifconfig` on terminal to check the name of your Ethernet connection. Usually it is eth1.
+
+2. Type in a terminal `$/sbin/ifconfig eth1 | grep "Bcast" | awk -F: '{print $3}' | awk '{print $1}'` to obtain the broadcast address of the Ethernet connection.  (Replace eth1 with the name you obtained from step 1). For example, let the broadcast address output from this step be 10.42.0.255
+
+3. Type `$nmap -n -sP 10.42.0.255/24` in the terminal. Replace 10.42.0.255 with the address obtained from step 2. The first IP is going to be the one of your PC and the second one is the one of the onboard pc (eg., 10.42.0.1)
+
+## Establish WiFi connection
+
+Now you can SSH into the onboard pc through ethernet using the command:
+
+`ssh emarolab@10.42.0.1`
+
+the ssh password is "Husqvarna". Now on the onboard dash type 
+
+`ifconfig`
+
+and identify the WiFi IP (eg., 130.251.13.113). Terminate the SSH session unplug the ethernet cable an use the identified WiFi IP to start a new SSH session.
+
 # How to drive the HRP using ROS
 0. Set up the target computer (i.e., the computer to be connected to the HRP), make sure it has a working ROS installation (http://www.ros.org/)
 1. Get the package **hrp.2015-11-27-11-45.tar.gz** from the EMAROlab staff
